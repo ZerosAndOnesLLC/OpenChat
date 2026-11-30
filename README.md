@@ -9,6 +9,7 @@
 [![CI](https://github.com/ZerosAndOnesLLC/OpenChat/actions/workflows/ci.yml/badge.svg)](https://github.com/ZerosAndOnesLLC/OpenChat/actions/workflows/ci.yml)
 [![API Build](https://github.com/ZerosAndOnesLLC/OpenChat/actions/workflows/api-release.yml/badge.svg)](https://github.com/ZerosAndOnesLLC/OpenChat/actions/workflows/api-release.yml)
 [![Desktop Build](https://github.com/ZerosAndOnesLLC/OpenChat/actions/workflows/tauri-release.yml/badge.svg)](https://github.com/ZerosAndOnesLLC/OpenChat/actions/workflows/tauri-release.yml)
+[![Discord](https://img.shields.io/badge/chat-Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/VXCQvUSk4Q)
 
 > A modern, fast, and secure team chat application built with Rust and Next.js. Self-host your team communications without compromising on features or performance.
 
@@ -813,6 +814,7 @@ We are committed to providing a welcoming and inclusive environment. Please read
 
 ## Support
 
+- **Discord**: [Zeros and Ones Discord](https://discord.gg/VXCQvUSk4Q) — ask in #help or chat in #general
 - **Documentation**: [docs.openchat.dev](https://docs.openchat.dev) (coming soon)
 - **Issues**: [GitHub Issues](https://github.com/yourusername/openchat/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/yourusername/openchat/discussions)

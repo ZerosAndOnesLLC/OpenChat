@@ -75,7 +75,11 @@ dotenvy = "0.15"
 regex = "1"
 
 # File Storage
-aws-sdk-s3 = "1"
+# default-features = false drops the SDK's legacy `rustls` feature, which pulls
+# rustls 0.21 + ring. `default-https-client` is the rustls 0.23 / aws-lc-rs
+# client (post-quantum X25519MLKEM768 capable). `sigv4a` keeps multi-region
+# access point signing.
+aws-sdk-s3 = { version = "1", default-features = false, features = ["default-https-client", "rt-tokio", "sigv4a"] }
 aws-config = "1"
 mime = "0.3"
 mime_guess = "2"

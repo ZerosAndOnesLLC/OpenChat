@@ -658,6 +658,10 @@ OpenChat uses OAuth 2.0 with PKCE for secure authentication:
 - TitaniumVault identity provider support
 - Secure token refresh mechanism
 
+### Transport security
+- All outbound and inbound TLS (HTTPS server, PostgreSQL, Redis, S3, OAuth) uses rustls with the aws-lc-rs provider; peers that support it negotiate the post-quantum hybrid key exchange X25519MLKEM768
+- No OpenSSL and no `ring`; the S3 client uses the AWS SDK's rustls 0.23 HTTPS client, not the legacy rustls 0.21 one
+
 ### Authorization
 - Organization-level isolation
 - Role-based access control (admin, member)

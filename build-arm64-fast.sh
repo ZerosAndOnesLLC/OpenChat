@@ -4,6 +4,9 @@
 
 set -e
 
+# Run from the api/ directory regardless of where this script is invoked
+cd "$(dirname "$(readlink -f "$0")")/api"
+
 echo "=========================================="
 echo "Fast ARM64 Build Process"
 echo "=========================================="

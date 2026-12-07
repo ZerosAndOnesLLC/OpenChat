@@ -764,7 +764,7 @@ Want to build from source or contribute to the desktop app? See the [Desktop Dev
 |-----------|----------------|-----|----------|---------|
 | API | `api/Cargo.toml` | `api-vX.Y.Z` | `api-release.yml` | GitHub-hosted (Ubuntu 22.04 x64 + arm64, glibc 2.35+) |
 | Desktop | `tauri/Cargo.toml` | `desktop-vX.Y.Z` | `tauri-release.yml` | GitHub-hosted (Linux x64/arm64, Windows, macOS) |
-| Web UI | `webui/package.json` | — | deployed via `webui/build-and-pub-to-s3.sh` | — |
+| Web UI | `webui/package.json` | — | deployed via `build-and-pub-to-s3.sh` | — |
 
 Use `scripts/release.sh` to cut a release:
 

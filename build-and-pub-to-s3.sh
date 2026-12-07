@@ -1,6 +1,9 @@
 #!/bin/bash
 set -e
 
+# Run from the webui/ directory regardless of where this script is invoked
+cd "$(dirname "$(readlink -f "$0")")/webui"
+
 #BUCKET="s3://identity.zerosandones.us"
 BUCKET="s3://0n1-openchat-prod"
 

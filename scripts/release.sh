@@ -13,7 +13,7 @@
 #   scripts/release.sh version <api|desktop|webui>
 #       Print the component's current version.
 #
-# The web UI has no release workflow; deploy it with webui/build-and-pub-to-s3.sh.
+# The web UI has no release workflow; deploy it with build-and-pub-to-s3.sh.
 
 set -euo pipefail
 
@@ -39,7 +39,7 @@ tag_prefix() {
     case "$1" in
         api) echo "api-v" ;;
         desktop) echo "desktop-v" ;;
-        webui) die "webui has no release tag; deploy it with webui/build-and-pub-to-s3.sh" ;;
+        webui) die "webui has no release tag; deploy it with build-and-pub-to-s3.sh" ;;
         *) die "unknown component '$1'" ;;
     esac
 }
@@ -89,7 +89,7 @@ cmd_bump() {
 
     git -C "$ROOT" commit --quiet -m "chore(release): $component $new"
     if [ "$component" = "webui" ]; then
-        echo "Committed. Open a PR, merge it, then deploy with webui/build-and-pub-to-s3.sh"
+        echo "Committed. Open a PR, merge it, then deploy with build-and-pub-to-s3.sh"
     else
         echo "Committed. Open a PR, merge it, then run: scripts/release.sh release $component"
     fi

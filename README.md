@@ -766,6 +766,8 @@ Want to build from source or contribute to the desktop app? See the [Desktop Dev
 | Desktop | `tauri/Cargo.toml` | `desktop-vX.Y.Z` | `tauri-release.yml` | GitHub-hosted (Linux x64/arm64, Windows, macOS) |
 | Web UI | `webui/package.json` | — | deployed via `build-and-pub-to-s3.sh` | — |
 
+**Discord announcement**: once a component's upload finishes for a stable release, its workflow calls `discord-release.yml`, which posts the changes since that component's previous stable release (`api-v*` and `desktop-v*` are tracked separately) to Discord. Pre-releases aren't announced. The webhook is the `DISCORD_RELEASE_WEBHOOK` repo secret. To re-announce a release, run `discord-release.yml` manually with its tag.
+
 Use `scripts/release.sh` to cut a release:
 
 ```bash
